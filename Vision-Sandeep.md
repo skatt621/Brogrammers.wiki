@@ -13,11 +13,14 @@ There are two problems solved by the system. First is the monetary loss incurred
 
 ## Key Stakeholders
 •     **Project sponsor**: Dr. Alan Hughes, Faculty, BJU Department of Computer Science  
+
 •     **Technical contact**: Dr. Alan Hughes, Faculty, Lab Support, BJU Department of Computer Science  
 
 ## User Classes
 •     **Administrator**: Can interact with the system at the highest level allowing for deletion of checks and the removal of clients among other admin-type duties involving the system itself or the database behind it.  
+
 •     **Supervisors**: Can interact with the system at a lower level than the admin and as such will not be able to control the deletion of users or clients. Have rights higher than a regular user possibly allowing for the tweaking of a regular user’s account details.  
+
 •     **Regular users**: Can add accounts and checks, receive documents to be printed and mailed and check the status of the bad checks and whether their writers have seen the letter, responded, etc.  
 
 
