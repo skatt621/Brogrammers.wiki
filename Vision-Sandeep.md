@@ -12,12 +12,12 @@ Many businesses that accept checks often will at some point have to deal with ba
 There are two problems solved by the system. First is the monetary loss incurred by the client’s not collecting or attempting to collect money from even a problematic writer of bad checks. Second is the time loss incurred by clients who before did such collection work manually.
 
 ## Key Stakeholders
-•     **Project sponsor**: Dr. Alan Hughes, Faculty, BJU Department of Computer Science
-•     **Technical contact**: Dr. Alan Hughes, Faculty, Lab Support, BJU Department of Computer Science
+•     **Project sponsor**: Dr. Alan Hughes, Faculty, BJU Department of Computer Science  
+•     **Technical contact**: Dr. Alan Hughes, Faculty, Lab Support, BJU Department of Computer Science  
 
 ## User Classes
-•     **Administrator**: Can interact with the system at the highest level allowing for deletion of checks and the removal of clients among other admin-type duties involving the system itself or the database behind it.
-•     **Supervisors**: Can interact with the system at a lower level than the admin and as such will not be able to control the deletion of users or clients. Have rights higher than a regular user possibly allowing for the tweaking of a regular user’s account details.
-•     **Regular users**: Can add accounts and checks, receive documents to be printed and mailed and check the status of the bad checks and whether their writers have seen the letter, responded, etc.
+•     **Administrator**: Can interact with the system at the highest level allowing for deletion of checks and the removal of clients among other admin-type duties involving the system itself or the database behind it.  
+•     **Supervisors**: Can interact with the system at a lower level than the admin and as such will not be able to control the deletion of users or clients. Have rights higher than a regular user possibly allowing for the tweaking of a regular user’s account details.  
+•     **Regular users**: Can add accounts and checks, receive documents to be printed and mailed and check the status of the bad checks and whether their writers have seen the letter, responded, etc.  
 
 
