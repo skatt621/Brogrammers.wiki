@@ -1,4 +1,4 @@
-## Cps 420 Vision
+# Cps 420 Vision
 
 | Version | Date              | Description | Author            |
 | ------- | ----------------- | ----------- | ------------------|
