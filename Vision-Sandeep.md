@@ -1,8 +1,8 @@
 ## Cps 420 Vision
 
-| Version | Date | Description | Author |
-| ------------- | ------------- |
-| 1.0  | September 8, 2018 | First draft | Sandeep Kattepogu |
+| Version | Date              | Description | Author            |
+| ------- | ----------------- | ----------- | ------------------|
+| 1.0     | September 8, 2018 | First draft | Sandeep Kattepogu |
 
 | First Header  | Second Header |
 | ------------- | ------------- |
