@@ -1,7 +1,8 @@
 ## Cps 420 Vision
 
 | Version | Date | Description | Author |
-| 1.0  | September 8, 2018 | First draft | Sandeep Kattepogu|
+| ------------- | ------------- |
+| 1.0  | September 8, 2018 | First draft | Sandeep Kattepogu |
 
 ## Introduction 
 The automated bounced check notification system will facilitate the business goings-on of any company that collects checks often. The system will support the submitting of bad checks for the automated sending of letters with custom time conditions.
