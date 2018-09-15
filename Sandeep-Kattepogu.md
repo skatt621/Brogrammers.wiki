@@ -1,1 +1,1 @@
-Dev Journal
+Inception-15/09/2018: rough draft of System Vision and Supplementary Specification finished; began working on Glossary
