@@ -1,2 +1,2 @@
-Inception-15/09/2018: rough draft of System Vision and Supplementary Specification finished; began working on Glossary (2 hours)
+Inception-15/09/2018: rough draft of System Vision and Supplementary Specification finished; began working on Glossary (2 hours)  
 Inception-15/09/2018: rough draft of Glossary finished; began editing (4 hours)
