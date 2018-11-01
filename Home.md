@@ -1,9 +1,11 @@
 # Welcome to the Check Hunters App wiki
 
-**Instructions to install on local machine:**
+## How to use the project:
 
-* Setup the project as described in the README.md file in the github repository at [here](https://github.com/skatt621/Brogrammers/)
+#### Step 1: Get the app up and running
 
-**Instructions to view on web hosting site:**
-
+**Either**
+* Install on local machine using the instructions [here](https://github.com/skatt621/Brogrammers/blob/master/README.md)
+or
 * Navigate to [the online app](https://checkhunters.herokuapp.com/)
+
