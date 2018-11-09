@@ -6,7 +6,7 @@
 
 * Install on local machine using the instructions [here](https://github.com/skatt621/Brogrammers/blob/master/README.md)
 or
-* Navigate to [the online app](https://checkhunters.herokuapp.com/)
+* Navigate to [the online app](https://thecheckhunters.pythonanywhere.com/)
 
 #### Step 2: Use the app:
 
