@@ -5,4 +5,5 @@
 * Still in the console, cd to `~/Brogrammers/check_hunters` and run `pip3.6 install -r requirements.txt` (Some notes on this: I'm actually not sure if it's supposed to be pip3 or pip3.6, you may want to try both. Also, ignore any virtual environment handling, since our app has a monopoly on this server, there's really no need for a virtual environment)
 * run `python3 manage.py collectstatic` to place all of the static files in a central location where pythonanywhere will look
 * run `python3 manage.py createsuperuser` and enter a username, email and password to create a Test User. Create the User with the information written on the Slack page.
+* download the `db.sqlite` file from the sharepoint site and upload it to the python anywhere site into the check hunters folder using the upload file option. 
 
