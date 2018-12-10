@@ -18,5 +18,8 @@ Construction—10/11/2018: started test scripts and making the reset page/link
   
 Construction—01/12/2018: finished test scripts and tried getting unit tests to work on live site  
 (6 hours)  
+
+Final submission—08/12/2018: compiled the final submission; worked on project history; fixed test scripts  
+(4 hours)
   
-TOTAL TIME SPENT: 37
+TOTAL TIME SPENT: 41
